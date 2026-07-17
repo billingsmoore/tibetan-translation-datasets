@@ -1,7 +1,9 @@
 # tibetan-translation-datasets
 
-Notebooks and documentation for creating, cleaning, converting, and formatting the Tibetan
-translation datasets used by the [MLotsawa](https://github.com/billingsmoore/MLotsawa) project.
+Notebooks and documentation for creating, cleaning, converting, and formatting Tibetan-to-English
+(and Tibetan-to-French/German/Spanish) translation datasets, and Tibetan monolingual data, for use in
+training machine translation models. Each source's notebooks convert raw material into a Hugging
+Face-compatible dataset, which is then published to the Hub for downstream model training.
 
 ## Layout
 
@@ -17,9 +19,5 @@ translation datasets used by the [MLotsawa](https://github.com/billingsmoore/MLo
 - `docs/` — write-ups documenting the datasets, notably `AggregatedData.md` describing the combined
   dataset and its per-source topic distributions
 
-## Relationship to MLotsawa
-
-This was originally `Notebooks/Datasets/` and `Docs/Datasets/` inside the MLotsawa repo, split out
-into its own repo since dataset creation/curation/formatting is a distinct concern from model
-training and translation-product code. Resulting datasets are published to the Hugging Face Hub
-(`billingsmoore/...` and related orgs) and consumed from there by MLotsawa's model training notebooks.
+Resulting datasets are published to the Hugging Face Hub (`billingsmoore/...` and related orgs) for
+consumption by downstream model training.
